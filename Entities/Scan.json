@@ -1,0 +1,44 @@
+{
+  "name": "Scan",
+  "type": "object",
+  "properties": {
+    "image_url": {
+      "type": "string",
+      "description": "URL of the scanned waste item image"
+    },
+    "item_name": {
+      "type": "string",
+      "description": "Name/description of the waste item"
+    },
+    "is_recyclable": {
+      "type": "boolean",
+      "description": "Whether the item is recyclable or not"
+    },
+    "recyclability_confidence": {
+      "type": "string",
+      "enum": [
+        "high",
+        "medium",
+        "low"
+      ],
+      "description": "Confidence level of the recyclability determination"
+    },
+    "instructions": {
+      "type": "string",
+      "description": "Instructions on how to recycle or dispose of the item"
+    },
+    "material_type": {
+      "type": "string",
+      "description": "Type of material (plastic, paper, glass, metal, etc.)"
+    },
+    "additional_notes": {
+      "type": "string",
+      "description": "Any additional notes about the item"
+    }
+  },
+  "required": [
+    "image_url",
+    "item_name",
+    "is_recyclable"
+  ]
+}
